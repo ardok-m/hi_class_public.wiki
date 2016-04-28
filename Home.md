@@ -1,6 +1,6 @@
-Welcome to the hi_class_teaser wiki!
+#hi_class: Horndeski in the Cosmic Linear Anisotropy Solving System
 
- # The Science
+## The Science
 
 Hi_CLASS implements Horndeski's theory in the modern Cosmic Linear Anisotropy Solving System. It can be used to compute any linear observable in seconds, including cosmological distances, CMB, matter power and number count spectra. Hi_CLASS can be readily interfaced with Monte Python to test Gravity and Dark Energy models.
 
@@ -12,7 +12,7 @@ Hi_CLASS has been used to obtain results in the following publications:
    * Constraints on deviations from LCDM within Horndeski gravity E. Bellini, A. Cuesta, R. Jimenez, L. Verde JCAP 1602 (2016)
    * Gravity at the horizon: on relativistic effects, CMB-LSS correlations and ultra-large scales in Horndeski's theory J. Renk, M. Zumalacarregui, F. Montanari 1604.03487
 
-# The Code
+## The Code
 
 Hi_CLASS is currently being developed by
 
