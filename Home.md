@@ -1,8 +1,10 @@
 #Horndeski in the Cosmic Linear Anisotropy Solving System
 
+![](http://www.thphys.uni-heidelberg.de/~zumalacarregui/imgs/hi_class.gif)
+
 ## The Science
 
-Hi_CLASS implements Horndeski's theory in the modern Cosmic Linear Anisotropy Solving System. It can be used to compute any linear observable in seconds, including cosmological distances, CMB, matter power and number count spectra. Hi_CLASS can be readily interfaced with Monte Python to test Gravity and Dark Energy models.
+Hi_CLASS implements Horndeski's theory in the modern [Cosmic Linear Anisotropy Solving System](www.class-code.net). It can be used to compute any linear observable in seconds, including cosmological distances, CMB, matter power and number count spectra. Hi_CLASS can be readily interfaced with Monte Python to test Gravity and Dark Energy models.
 
 Horndeski is the most general scalar-tensor theory described by second-order equations of motion, and contains many well known models, including (but by no means limited to) covariant Galileons, Brans-Dicke, f(R), k-essence and quintesssence. Hi_CLASS relies on a powerfull formulation of the Effective Field Theory for Dark Energy developed by E. Bellini and I. Sawicki (see JCAP 1407 (2014) 050).
 
@@ -24,3 +26,5 @@ Hi_CLASS is currently being developed by
 We are very grateful to Thomas Tram for his invaluable advice and Janina Renk for puting Hi_CLASS to work during her Master's thesis and suggesting improvements.
 
 Hi_CLASS has been tested against EFTCAMB and the Galileon code developed by Barreira et al. (also based on CAMB). The results agree within 1% for the CMB-TT spectra, 0.1% for matter power spectra and, 0.01% for the background expansion (using default parameters). 
+
+![](http://www.thphys.uni-heidelberg.de/~zumalacarregui/imgs/CAMB_compare_Cl_web_inverse.png)
