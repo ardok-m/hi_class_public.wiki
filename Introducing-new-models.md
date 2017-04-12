@@ -10,7 +10,7 @@ The above methods run a loop over the different expansion and gravity models, as
 
 Introducing a new model (for either expansion or gravity) on top of the ones available by default (summarised in table 1 of [the hi_class paper](http://inspirehep.net/record/1462237)) is as simple as finding all the instances of an already existing case (i.e. type `grep propto_omega */*.*` in the terminal from the hi_class directory), copying these functions and adapting them to the physics of the new model. 
 
-**Planck Mass variation:** The effective Planck mass $M_*^2$ and $\alpha_M$ are related by $ \alpha_{\textrm{M}}\equiv\frac{\mathrm{d}\ln M_{*}^{2}}{\mathrm{d}\ln a}$  For models with variations of the effective Planck mass $M_*^2$ there are two possibilities:
+**Planck Mass variation:** The effective Planck mass $M_*^2$ and $\alpha_M$ are related by $ \alpha_M}\equiv\frac{\mathrm{d}\ln M_{*}^{2}}{\mathrm{d}\ln a}$  For models with variations of the effective Planck mass $M_*^2$ there are two possibilities:
 * By setting `M_pl_evolution_smg == _TRUE_` (in `input.c`) $M_*^2$ is obtained by integrating $\alpha_M$ (with an initial condition)
 * Otherwise $\alpha_M$ will be obtained by differentiating $M_*^2$.
 
