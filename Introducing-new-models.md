@@ -11,4 +11,5 @@ Introducing a new model (for either expansion or gravity) on top of the ones ava
 **Planck Mass variation:** The effective Planck mass $M_*^2$ and $\alpha_M$ are related by $ \alpha_{\textrm{M}}\equiv\frac{\mathrm{d}\ln M_{*}^{2}}{\mathrm{d}\ln a}$  For models with variations of the effective Planck mass $M_*^2$ there are two possibilities:
 * By setting `M_pl_evolution_smg == _TRUE_` (in `input.c`) $M_*^2$ is obtained by integrating $\alpha_M$ (with an initial condition)
 * Otherwise $\alpha_M$ will be obtained by differentiating $M_*^2$.
-The option can be set in `input.c`
+
+This option can be set in `input.c` for each model.
