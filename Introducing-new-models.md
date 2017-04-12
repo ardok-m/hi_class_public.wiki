@@ -1,4 +1,4 @@
-**For a step-by-step example** see in the [exercises on hi_class (Cosmo Tools 2017 @ IFT, Madrid)](https://workshops.ift.uam-csic.es/files/208/hi_class_exercises_IFT.pdf) (Ex 4)
+**For a step-by-step example** see the [exercises on hi_class (Cosmo Tools 2017 @ IFT, Madrid)](https://workshops.ift.uam-csic.es/files/208/hi_class_exercises_IFT.pdf)
 
 All the hi_class related variables are suffixed by the letters `smg`, standing for *scalar modified gravity*. This notation allows one to find all the modifications simply by typing `grep smg */*.*` in the terminal from the hi_class directory. The model for the background expansion and the $\alpha$ functions are set through `expansion_model_smg` and `gravity_model_smg` variables. The only methods that depend explicitly on the model are the following:
  * `input_read_parameters` reads the value of `gravity_model_smg` and `expansion_model_smg`, together with the parameters describing the parameterisation and the expansion. Then it applies different options and tests depending on the specific case.
