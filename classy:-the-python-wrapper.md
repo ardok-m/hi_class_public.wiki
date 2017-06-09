@@ -7,4 +7,4 @@ make classy
 Note that `make classy` do NOT update `classy.c` with any change done in the source code of (hi_)CLASS. If you modified hi_class, you must remove `classy.c` (i.e `rm python/classy.c`) before running `make classy`.
 
 # Basic usage
-See [CLASS wiki](https://github.com/lesgourg/class_public/wiki/Python-wrapper#basic-usage)
+See [Python-wrapper/basic-usage section](https://github.com/lesgourg/class_public/wiki/Python-wrapper#basic-usage) in CLASS wiki
