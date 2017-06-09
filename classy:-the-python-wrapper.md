@@ -4,7 +4,11 @@ If `classy` was not previously compiled (because we used `make class` instead of
 ```
 make classy
 ```
-Note that `make classy` do NOT update `classy.c` with any change done in the source code of (hi_)CLASS. If you modified hi_class, you must remove `classy.c` (i.e `rm python/classy.c`) before running `make classy`.
+Note that `make classy` do NOT update `classy.c` with any change done in the source code of (hi_)CLASS. If hi_class was modified, one must remove `classy.c` (i.e `rm python/classy.c`) before running `make classy` or, alternatively, in case recompilation is always desired, create `python/setup.cfg` and put in it:
+```
+[build_ext]
+force=1
+```
 
 # Basic usage
 See [Python-wrapper/basic-usage section](https://github.com/lesgourg/class_public/wiki/Python-wrapper#basic-usage) in CLASS wiki
