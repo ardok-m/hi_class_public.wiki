@@ -1,0 +1,10 @@
+For a detailed documentation on classy see the [CLASS wiki](https://github.com/lesgourg/class_public/wiki/Python-wrapper).
+
+If `classy` was not previously compiled (because we used `make class` instead of `make`), we have to compile it now:
+```
+make classy
+```
+Note that `make classy` do NOT update `classy.c` with any change done in the source code of (hi_)CLASS. If you modified hi_class, you must remove `classy.c` (i.e `rm python/classy.c`) before running `make classy`.
+
+# Basic usage
+See [CLASS wiki](https://github.com/lesgourg/class_public/wiki/Python-wrapper#basic-usage)
