@@ -13,7 +13,7 @@ gravity_model = propto_omega
 parameters_smg = 1., 0.625, 0., 0., 1.
 output = tCl,pCl,lCl,mPk
 root = output/hi_class-paper-fig2/b0.625_  # Choose the path you want
-write parameters = yeap  # We suggest writting to be sure what file goes with what parameters
+write parameters = yeap  # We suggest writting them to be sure what file goes with what parameters
 ```
 
 To compute the others models, we only have to change the `parameters_smg` line to one of:
@@ -48,6 +48,7 @@ from matplotlib import pyplot as plt
 
 # In[2]:
 
+#This way of calculating the relative deviation works because the the x-axis arrays are equal.
 def reldev(y1, y2):
     return 100*(y2 - y1)/y1
 
