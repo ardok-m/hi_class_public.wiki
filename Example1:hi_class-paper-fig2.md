@@ -36,7 +36,20 @@ Then, from the hi_class_public directory, run
     ```
 This will create the requested files, i.e. `b0.625_cl.dat`, `b0.625_pk.dat`,  `b0.625_parameters.ini` and   `b0.625_unused_parameters`, in the `output/hi_class-paper-fig2`.
 
-Doing the same for the other parameters, we can go to the plotting part.
+After doing the same for the other parameters, we only have to compute the LCDM results to compare with. The minimal ini-file would be
+
+```
+output = tCl,pCl,lCl,mPk
+root = output/hi_class-paper-fig2/lcdm_
+write parameters = yeap
+```
+
+And, again:
+```
+./class /path/to/my_lcdm_ini_file.ini
+```
+
+Now we can plot the results and compare the modified gravity models with LCDM
 
 ## Plot the results (with python)
 Let's create the following python script (or jupyter notebook) in the output directory (i.e. `output/hi_class-paper-fig2`):
