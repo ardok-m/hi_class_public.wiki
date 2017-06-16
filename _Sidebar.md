@@ -1,13 +1,8 @@
 [Home][home]
-
 [Installation][installation]
-
 [Basic usage][Basic-usage]
-
 [classy: the python wrapper][classy]
-
 [Introducing new models][new-models]
-
 [Example 1: hi_class paper fig2][example1]
 
 [home]: https://github.com/ardok-m/hi_class_public/wiki
