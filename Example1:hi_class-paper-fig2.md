@@ -91,11 +91,11 @@ ax[0, 0].set_ylabel(r'$[l(l+1)/2\pi]c^{TT}_l$')
 ax[0, 1].loglog(pkList[0], pkList[1], '--', label=label)
 ax[0, 1].set_ylabel(r'$P(k)$')
 
-ax[1, 0].semilogx(clList[0], reldev(cl[0][1], clList[1]), '--', label=label)
+ax[1, 0].semilogx(clList[0], reldev(clList[1], clList[1]), '--', label=label)
 ax[1, 0].set_xlabel('l')
 ax[1, 0].set_ylabel(r'rev.dev [%]')
 
-ax[1, 1].semilogx(pkList[0], reldev(pk[0][1], pkList[1]), '--', label=label)
+ax[1, 1].semilogx(pkList[0], reldev(pkList[1], pkList[1]), '--', label=label)
 ax[1, 1].set_xlabel('k')
 ax[1, 1].set_ylabel(r'rev.dev [%]')
 
