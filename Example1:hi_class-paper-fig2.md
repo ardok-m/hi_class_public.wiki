@@ -1,4 +1,4 @@
-In this entry we will show how to obtain the figure 2 of hi_class paper ([arXiv:1605.06102](https://arxiv.org/abs/1605.06102).
+In this entry we will show how to obtain the figure 2 of hi_class paper ([arXiv:1605.06102](https://arxiv.org/abs/1605.06102)).
 
 ## Compute the models
 First of all, we need to create the corresponding ini-files. The figure's caption tells us that they used "lcdm" as expansion model and "propto_omega" as gravity model. In addition, they chose x_k = 1, x_t = x_m = 0, M*^2_ini = 1. This configuration can be summarized in the following lines:
