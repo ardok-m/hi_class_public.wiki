@@ -1,0 +1,3 @@
+In this entry we will show how to obtain figure 2 of hi_class paper (arXiv:1605.06102).
+
+First of all, w
