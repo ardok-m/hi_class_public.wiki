@@ -1,14 +1,13 @@
-In this entry we will show how to obtain figure 2 of hi_class paper ([arXiv:1605.06102](https://arxiv.org/abs/1605.06102).
+In this entry we will show how to obtain the figure 2 of hi_class paper ([arXiv:1605.06102](https://arxiv.org/abs/1605.06102).
 
 ## Compute the models
-First of all, we need to create the corresponding ini-files. The figure's caption tell us that they used "lcdm" as expansion model and "propto_omega" as gravity model. In addition, they chose x_k = 1, x_t = x_m = 0, M*^2_ini = 1. This configuration can be summarized in the following lines:
+First of all, we need to create the corresponding ini-files. The figure's caption tells us that they used "lcdm" as expansion model and "propto_omega" as gravity model. In addition, they chose x_k = 1, x_t = x_m = 0, M*^2_ini = 1. This configuration can be summarized in the following lines:
 
 ```
 Omega_Lambda = 0
 Omega_fld = 0
 Omega_smg = -1
 expansion_model = lcdm
-expansion_smg = 0.5
 gravity_model = propto_omega
                 #x_k, x_b, x_m, x_t, M*^2_ini
 parameters_smg = 1., 0.625, 0., 0., 1.
@@ -37,7 +36,7 @@ Then, from the hi_class_public directory, run
     ```
 This will create the requested files, i.e. `b0.625_cl.dat`, `b0.625_pk.dat`,  `b0.625_parameters.ini` and   `b0.625_unused_parameters`, in the `output/hi_class-paper-fig2`.
 
-Doing the same for the other parameters, we can pass to the plotting part.
+Doing the same for the other parameters, we can go to the plotting part.
 
 ## Plot the results (with python)
 Let's create the following python script (or jupyter notebook) in the output directory (i.e. `output/hi_class-paper-fig2`):
@@ -102,7 +101,7 @@ plt.show()
 plt.close()
 ```
 
-Now, run, from the output directory:
+Now, from the output directory run:
 ```
 python my_script.py
 ```
