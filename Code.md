@@ -1,7 +1,7 @@
 # Philosophy of the code
 based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_philosophy.pdf, https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf and https://workshops.ift.uam-csic.es/files/208/hi_class_course_IFT.pdf
 
-- The CLASS Commandments
+## The CLASS Commandments
 
 - Notation from Ma & Bertschinger (astro-ph/9506072)
 - Distinct modules with separate physical tasks: 1 input.c 2 background.c 3 thermodynamics.c 4 perturbations.c 5 primordial.c 6 nonlinear.c 7 transfer.c 8 spectra.c 9 lensing.c 10 output.c
@@ -22,6 +22,8 @@ based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_philosophy.pdf
 
 # Structure
 extracted from https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf
+
+## CLASS modules
 
 A CLASS module is:
 
