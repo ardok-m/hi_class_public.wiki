@@ -44,8 +44,8 @@ background.c| background| ba| pba | background quantities as funct. of conformal
 thermodynamics.c | thermodynamics | th | pth | thermo. quantities as funct. of conformal time (tau).
 perturbation.c | perturb | pt | ppt | source functions S(k,t)
 primordial.c | primordial | pm | ppm | primordial spectra P(k)
-nonlinear.c  | nonlinear  | nl | pnl | non-linear corrections alpha_{NL}(k,tau)
-transfer.c   | tranfers   | tr | ptr | transfer functions Delta_l(k)
+nonlinear.c  | nonlinear  | nl | pnl | non-linear corrections α_NL(k,tau)
+transfer.c   | tranfers   | tr | ptr | transfer functions  ∆_l(k)
 spectra.c    | spectra    | sp | psp | linear and/or non-linear P(k,z), cl's
 lensing.c    | lensing    | le | ple | lensed cl's
 output.c     | output     | op | pop | description of output format
