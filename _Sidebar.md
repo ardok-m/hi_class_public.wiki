@@ -6,6 +6,8 @@
 
 [classy: the python wrapper][classy]
 
+[Code][code]
+
 [Introducing new models][new-models]
 
 [Example 1: hi_class paper fig2][example1]
@@ -16,3 +18,4 @@
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [installation]: https://github.com/ardok-m/hi_class_public/wiki/Installation
 [new-models]: https://github.com/ardok-m/hi_class_public/wiki/Introducing-new-models
+[code]: https://github.com/ardok-m/hi_class_public/wiki/Code
