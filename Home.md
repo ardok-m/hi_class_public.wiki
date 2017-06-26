@@ -1,4 +1,4 @@
-#Horndeski in the Cosmic Linear Anisotropy Solving System
+# Horndeski in the Cosmic Linear Anisotropy Solving System
 
 ## The Science
 
