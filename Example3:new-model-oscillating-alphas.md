@@ -87,7 +87,7 @@ This block of code set the initial condition for the Planck Mass. As we will onl
 
     }
 ```
-Note: We have written the new lines just after propto_omega to have all modifications at the same level, since next steps would be messier if put the last one. 
+Note: We have written the new lines just after propto_omega to have all modifications at the same level since next steps would be messier if put the last one. 
 
 We move to the next ocurrence of `propto_omega` in `background.c`:
 
@@ -107,7 +107,7 @@ We move to the next ocurrence of `propto_omega` in `background.c`:
     }
 ```
 
-we will copy this block and modify it to our needs. We suggest pasting it just below for clarity since the last blocks are bigger and messier. The new block should look something like this:
+We will copy this block and modify it to our needs. We suggest pasting it just below for clarity since the last blocks are bigger and messier. The new block should look something like this:
 
 ```
     else if (pba->gravity_model_smg == oscillating_omega) {	
@@ -154,6 +154,18 @@ and modify it to use the conformal time:
     tau = pvecback_B[pba->index_bi_tau];
 ```
 
+This should have lead to something like this:
+
+```
+    double a, M_pl, tau;
+    double rho_tot, p_tot;
+    double Omega_smg;
+    
+    a = pvecback_B[pba->index_bi_a];
+    tau = pvecback_B[pba->index_bi_tau];
+    M_pl = pvecback_B[pba->index_bi_M_pl_smg];
+```
+
 Now, we can move on. Next ocurrence is in line 2689:
 
 
@@ -184,7 +196,7 @@ Again, we copy and modify the `propto_omega` block:
      break;
 ```
 
-This time you can put it wherever you prefer. We have chosen after the `propto_omega` block to be able to display it together:
+This time you can put it wherever you prefer but we have chosen to put it after the `propto_omega` block to have all models to the same relative level, apart from the fact that this way we are able to display them together:
 
 ```
 int background_gravity_parameters(
