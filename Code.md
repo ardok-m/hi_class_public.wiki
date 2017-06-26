@@ -1,10 +1,10 @@
 # Philosophy of the code
-based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_philosophy.pdf, https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf and https://workshops.ift.uam-csic.es/files/208/hi_class_course_IFT.pdf
+This part is based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_philosophy.pdf, https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf and https://workshops.ift.uam-csic.es/files/208/hi_class_course_IFT.pdf
 
 ## The CLASS Commandments
 
 - Notation from Ma & Bertschinger (astro-ph/9506072)
-- Distinct modules with separate physical tasks: 1 input.c 2 background.c 3 thermodynamics.c 4 perturbations.c 5 primordial.c 6 nonlinear.c 7 transfer.c 8 spectra.c 9 lensing.c 10 output.c
+- Distinct modules with separate physical tasks: 1. `input.c`, 2. `background.c`, 3. `thermodynamics.c`, 4. `perturbations.c`, 5. `primordial.c`, 6. `nonlinear.c`, 7. `transfer.c`, 8. `spectra.c`, 9. `lensing.c`, 10. `output.c`
 - Each module associated with a structure xx, containing all what other modules need to know, and nothing else.
 - Documentation + Version history [github.com/lesgourg/class_public]
 - Structure for approximations, always chosen in terms of dimensionless ratios
@@ -21,7 +21,7 @@ based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_philosophy.pdf
     - implement equations (background.c, perturbations.c)
 
 # Structure
-extracted from https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf
+This part is extracted from https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf
 
 ## CLASS modules
 
