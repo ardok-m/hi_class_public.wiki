@@ -1,7 +1,7 @@
 # Modify input.c: new input parameter
 Based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture6_input_module.pdf
 
-We will modify input.c so that hi_class accepts the baryon fraction (eta_b) as input parameter, apart from `Omega_b` (the baryon energy density ratio) and `omega_b` (omega_b * h^2 = Omega_b), which are the variables already defined.
+We will modify input.c so that hi_class accepts the baryon fraction (`eta_b`) as input parameter, apart from `Omega_b` (the baryon energy density ratio) and `omega_b` (omega_b * h^2 = Omega_b), which are the variables already defined.
 
 In the referenced slides, they show that:
 ```
