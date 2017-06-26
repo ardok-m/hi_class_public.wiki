@@ -133,13 +133,13 @@ At this point we realize we need to accept a new input parameter: the frequency 
 We must go to the beginning of the function `background_gravity_functions` (line 2474 after the above modifications) and locate the declaration of `a` and `M_pl`:
 
 ```
-double a, M_pl;
+    double a, M_pl;
 ```
 
 Where we have to add our new variable `tau`:
 
 ```
-double a, M_pl, tau;
+    double a, M_pl, tau;
 ```
 
 Then, copy the definition of `a`:
