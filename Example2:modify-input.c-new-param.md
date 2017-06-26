@@ -51,6 +51,8 @@ To keep it clean, we will add our new parameter after the `class_call` that fill
              errmsg);
 ```
 
+Note: We can use `param3` and `flag3` because they are already initialized. In case a fourth variable were desired, we would have to initialized them at the beginning of the function (input_read_parameters) with the others (lines 521 and 522).
+
 Then, we have to modify the `class_test` conditions, so that only one of the three variables is given as input:
 
 ```
