@@ -11,7 +11,9 @@
 [Introducing new models][new-models]
 
 [Example 1: hi_class paper fig2][example1]
+
 [Example 2: modify input.c.New param][example2]
+
 [Example 3: new gravity model. Ocillating alphas][example3]
 
 [home]: https://github.com/ardok-m/hi_class_public/wiki
