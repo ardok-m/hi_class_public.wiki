@@ -3,10 +3,10 @@ For a detailed description of the installation process (and failure solving) see
 # Dependencies
 ` > gcc-4.2`  
 ` = python-2.7`  
-`numpy`  
+`cython` (for classy)
+`numpy`  (for classy and the others python modules)
 `scipy` (for CPU.py)  
 `matplotlib` (for CPU.py and test_class.py)  
-`cython` (for classy)
 
 Note: For python dependencies, a "just works" solution is [Anaconda](https://www.continuum.io/downloads).
 
