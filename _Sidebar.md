@@ -6,12 +6,13 @@
 
 [classy: the python wrapper][classy]
 
-- The code:
-    - [Code 1: Philosophy and structure][code]
-
 [Introducing new models][new-models]
 
-- Examples:
+The code:
+    - [Code 1: Philosophy and structure][code]
+
+
+Examples:
 
     - [Example 1: hi_class paper fig2. Using ./class and classy][example1]
      
