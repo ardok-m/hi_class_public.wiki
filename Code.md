@@ -5,7 +5,7 @@ This part is based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_p
 
 - Notation from Ma & Bertschinger (astro-ph/9506072)
 - Distinct modules with separate physical tasks: 1. `input.c`, 2. `background.c`, 3. `thermodynamics.c`, 4. `perturbations.c`, 5. `primordial.c`, 6. `nonlinear.c`, 7. `transfer.c`, 8. `spectra.c`, 9. `lensing.c`, 10. `output.c`
-- Each module associated with a structure xx, containing all what other modules need to know, and nothing else.
+- Each module associated with a structure `xx`, containing all what other modules need to know, and nothing else.
 - Documentation + Version history
 - Structure for approximations, always chosen in terms of dimensionless ratios
 - All precision variables grouped in one single place (`input.c`)
