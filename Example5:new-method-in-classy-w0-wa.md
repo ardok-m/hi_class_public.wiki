@@ -9,7 +9,7 @@ python implementation that allows working with C code from python. This means
 that syntaxis varies a bit from the standard python, and that we need some C
 concepts to be able to actually work with hi_class C functions. Note that in
 order to access C structure objets (e.g. `ba.index_bg_H`) one must have
-defined them in `cclassy.pxd`.
+declared them in `cclassy.pxd`.
 
 For the first quantity, w_0, we only need the scalar field's energy density
 and pressure, which are directly calculated by hi_class in the background
@@ -48,7 +48,6 @@ how it is implemented. A good example of such variable is the `Hubble` method
         free(pvecback)
 
         return H
-
     ```
 
 As we see, at the beginning of the function all C variables are initialized,
@@ -59,7 +58,7 @@ to convert the desired redshift value to conformal time, which is the argument
 in `background.c`, and must be called as in C code (using pointers, etc.).
 Then, the `H` value is extracted from the array, using the CLASS indexing
 method. Also remember that in order to access C structure objets (e.g.
-`ba.index_bg_H`) one must have defined them in `cclassy.pxd`. Finally,
+`ba.index_bg_H`) one must have declared them in `cclassy.pxd`. Finally,
 `pvecback` is freed to avoid memory leakages.
 
 After this boresome explanation, let's continue with our work. As we said, we
