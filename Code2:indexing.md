@@ -53,6 +53,8 @@ of the same kind were defined. A good example are these lines
 
 ## Adding new indices
 
+Based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture5_index_and_error.pdf
+
 - All indices are called `index_xx_name-of-variable` (e.g. `index_bg_cdm`).
 - They must be declared in the corresponding structure in the module header
   `include/xxx.h` 
