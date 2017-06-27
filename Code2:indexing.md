@@ -24,7 +24,7 @@ any value in tables, by the functions `xxx_indices(...)`. In addition, there
 is an specific macro to assing indices: `class_define_index(...)` (defined in
 `include/common.h:234`):
 
-    ```
+```
     /* macro for defining indices (usually one, sometimes a block) */
 #define class_define_index(index,                                       \
                            condition,                                   \
@@ -35,7 +35,7 @@ is an specific macro to assing indices: `class_define_index(...)` (defined in
       running_index += number_of_indices;                               \
     }                                                                   \
   }
-    ```
+```
 
 Note: `number_of_indices` is usually 1 but could be more if different species
 of the same kind were defined. A good example are these lines
