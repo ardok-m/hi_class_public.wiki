@@ -53,10 +53,10 @@ of the same kind were defined. A good example are these lines
 
 ## Adding new indices
 
-- All indices are called `index_xx_name-of-variable` (e.g. index_bg_cdm).
+- All indices are called `index_xx_name-of-variable` (e.g. `index_bg_cdm`).
 - They must be declared in the corresponding structure in the module header
   `include/xxx.h` 
-- In the same structure, the associated new flag is declared (e.g. has_cdm) if
+- In the same structure, the associated new flag is declared (e.g. `has_cdm`) if
   the new variable will not be always stored.
 - In the corresponding `xxx_indices(...)` write the piece of code to assign
   the index to `index_xx_name-of-variable`, e.g. (`source/background.c:690`)
