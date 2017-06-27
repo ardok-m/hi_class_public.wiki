@@ -9,9 +9,9 @@ In other words, suppose you want to use the redshift value at a time. Say that
 its associated index number is 0, then to recover its value you would do 
 `pvecback[0]`. Nevertheless, if you introduced a new variable and placed it
 before the redshift value, `pvecback[0]` would be the value of this new
-variable instead of that of 'z', having to check and update all your code.
-This will become messier as the number of variables grows and, specially,
-makes the code more dificult to debug and develop.
+variable instead of that of 'z', which would be `pvecback[1]`, having to check
+and update all your code.  This will become messier as the number of variables
+grows and, specially, makes the code more dificult to debug and develop.
 
 The CLASS approach, instead, is **dynamically linking** the index numbers,
 i.e. you would never access redshift value using the actual index value, but
