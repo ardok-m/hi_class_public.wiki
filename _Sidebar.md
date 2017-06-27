@@ -10,7 +10,7 @@
 
 The code:
 
-- [Code 1: Philosophy and structure][code]
+- [Code 1: Philosophy and structure][code1]
 
 
 Examples:
@@ -30,7 +30,7 @@ Examples:
 [classy]: https://github.com/ardok-m/hi_class_public/wiki/classy:-the-python-wrapper
 [installation]: https://github.com/ardok-m/hi_class_public/wiki/Installation
 [new-models]: https://github.com/ardok-m/hi_class_public/wiki/Introducing-new-models
-[code]: https://github.com/ardok-m/hi_class_public/wiki/Code
+[code1]: https://github.com/ardok-m/hi_class_public/wiki/Code1:philosophy-and-structure
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
 [example3]: https://github.com/ardok-m/hi_class_public/wiki/Example3:new-model-oscillating-alphas
