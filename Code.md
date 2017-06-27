@@ -17,8 +17,8 @@ This part is based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_p
 - Easy to add new components:
     - Search for inspirational ingredient
     - Copy, paste & adapt to:
-    - interpret parameters (input.c)
-    - implement equations (background.c, perturbations.c)
+    - interpret parameters (`input.c`)
+    - implement equations (`background.c`, `perturbations.c`)
 
 # Structure
 This part is extracted from https://lesgourg.github.io/class-tour/Tokyo2014/lecture2_structure.pdf
@@ -27,13 +27,13 @@ This part is extracted from https://lesgourg.github.io/class-tour/Tokyo2014/lect
 
 A CLASS module is:
 
-- a file include/xxx.h containing some declarations
-- a file source/xxx.c containing some functions each module is a associated with a structure xx
-- each module is a associated with a structure xx, containing all what other modules need to know, and nothing else some fields in this structure are filled in the input.c module (input paramet
-- some fields in this structure are filled in the input.c module (input parameters
+- a file `include/xxx.h` containing some declarations
+- a file `source/xxx.c` containing some functions each module is a associated with a structure `xx`
+- each module is a associated with a structure `xx`, containing all what other modules need to know, and nothing else some fields in this structure are filled in the `input.c` module 
+- some fields in this structure are filled in the `input.c` module (input parameters
 relevant for this module)
-- all other fields are filled by a function xxx_init(...)
-- "executing a module” ≡ calling xxx_init(...)
+- all other fields are filled by a function `xxx_init(...)`
+- "executing a module” ≡ calling `xxx_init(...)`
 
 Schematically:
 
@@ -60,11 +60,10 @@ Another important issue is that CLASS runs as less modules as possible; i.e. if 
 
 Each module contains, in this order:
 
-- some functions xxx_external_1(...), ..., xxx_external_n(...) that can be called from other modules (e.g. to read correctly or interpolate the content of the structure xx)
+- some functions `xxx_external_1(...)`, ..., `xxx_external_n(...)` that can be called from other modules (e.g. to read correctly or interpolate the content of the structure `xx`)
 
-- a function xxx_init(...) filling the structure xx
-- a function xxx_free(...) freeing all the memory all the memory allocated to this structure
-- some functions xxx_internal_1(...), ..., xxx_internal_m(...) that are called only inside the module, within xxx_init(...) 
-
+- a function `xxx_init(...)` filling the structure `xx`
+- a function `xxx_free(...)` freeing all the memory all the memory allocated to this structure
+- some functions `xxx_internal_1(...)`, ..., `xxx_internal_m(...)` that are called only inside the module, within `xxx_init(...)` 
 
 
