@@ -16,7 +16,7 @@ This part is based on https://lesgourg.github.io/class-tour/Tokyo2014/lecture1_p
 - `if (has xxx) { (xxx physics) }`
 - Easy to add new components:
     - Search for inspirational ingredient
-    - Copy, paste & adapt to:
+    - Copy, paste & adapt
     - interpret parameters (`input.c`)
     - implement equations (`background.c`, `perturbations.c`)
 
