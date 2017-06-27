@@ -16,7 +16,7 @@
 
 [Example 3: new gravity model. Ocillating alphas][example3]
 
-[Example 4: new species. DCDM][example4]
+[Example 4: new species][example4]
 
 [home]: https://github.com/ardok-m/hi_class_public/wiki
 [Basic-usage]: https://github.com/ardok-m/hi_class_public/wiki/Basic-usage
