@@ -10,7 +10,7 @@
 
 [Introducing new models][new-models]
 
-[Example 1: hi_class paper fig2][example1]
+[Example 1: hi_class paper fig2. Using ./class and classy][example1]
 
 [Example 2: modify input.c.New param][example2]
 
