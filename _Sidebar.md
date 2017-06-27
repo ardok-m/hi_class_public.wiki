@@ -16,6 +16,8 @@
 
 [Example 3: new gravity model. Ocillating alphas][example3]
 
+[Example 4: new species. DCDM][example4]
+
 [home]: https://github.com/ardok-m/hi_class_public/wiki
 [Basic-usage]: https://github.com/ardok-m/hi_class_public/wiki/Basic-usage
 [classy]: https://github.com/ardok-m/hi_class_public/wiki/classy:-the-python-wrapper
@@ -25,3 +27,4 @@
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
 [example3]: https://github.com/ardok-m/hi_class_public/wiki/Example3:new-model-oscillating-alphas
+[example4]: https://github.com/ardok-m/hi_class_public/wiki/Example4:new-species
