@@ -6,19 +6,22 @@
 
 [classy: the python wrapper][classy]
 
-[Code][code]
+- The code:
+    - [Code 1: Philosophy and structure][code]
 
 [Introducing new models][new-models]
 
-[Example 1: hi_class paper fig2. Using ./class and classy][example1]
+- Examples:
 
-[Example 2: modify input.c.New param][example2]
-
-[Example 3: new gravity model. Ocillating alphas][example3]
-
-[Example 4: new species][example4]
-
-[Example 5: new method in classy. w0-wa][example5]
+    - [Example 1: hi_class paper fig2. Using ./class and classy][example1]
+     
+    - [Example 2: modify input.c.New param][example2]
+     
+    - [Example 3: new gravity model. Ocillating alphas][example3]
+     
+    - [Example 4: new species][example4]
+     
+    - [Example 5: new method in classy. w0-wa][example5]
 
 [home]: https://github.com/ardok-m/hi_class_public/wiki
 [Basic-usage]: https://github.com/ardok-m/hi_class_public/wiki/Basic-usage
