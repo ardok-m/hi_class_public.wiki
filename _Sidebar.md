@@ -30,4 +30,4 @@
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
 [example3]: https://github.com/ardok-m/hi_class_public/wiki/Example3:new-model-oscillating-alphas
 [example4]: https://github.com/ardok-m/hi_class_public/wiki/Example4:new-species
-[example5]: https://github.com/ardok-m/hi_class_public/wiki/Example4:new-method-in-classy-w0-wa
+[example5]: https://github.com/ardok-m/hi_class_public/wiki/Example5:new-method-in-classy-w0-wa
