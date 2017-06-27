@@ -5,7 +5,7 @@ For a detailed description of the installation process (and failure solving) see
 ` = python-2.7`  
 `numpy`  
 `scipy` (for CPU.py)  
-`matplotlib` (for CPU.py and test_class.py)
+`matplotlib` (for CPU.py and test_class.py)  
 `cython` (for classy)
 
 Note: For python dependencies, a "just works" solution is [Anaconda](https://www.continuum.io/downloads).
