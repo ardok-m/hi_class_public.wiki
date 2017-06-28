@@ -36,7 +36,7 @@ Examples:
 
 [code1]: https://github.com/ardok-m/hi_class_public/wiki/Code1:philosophy-and-structure
 [code2]: https://github.com/ardok-m/hi_class_public/wiki/Code2:indexing
-[code2]: https://github.com/ardok-m/hi_class_public/wiki/Code2:errors
+[code3]: https://github.com/ardok-m/hi_class_public/wiki/Code2:errors
 
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
