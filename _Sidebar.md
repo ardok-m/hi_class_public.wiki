@@ -14,7 +14,7 @@ The code:
 - [Code 2: Indexing][code2]
 - [Code 3: Errors][code3]
 - [Code 4: input.c][code4]
-- [Code 6: thermodynamics.c][code4]
+- [Code 6: thermodynamics.c][code6]
 
 
 Examples:
