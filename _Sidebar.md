@@ -15,7 +15,7 @@ The code:
 - [Code 3: Errors][code3]
 - [Code 4: input.c][code4]
 - [Code 6: thermodynamics.c][code6]
-- [Code 7: perturbations.c][code6]
+- [Code 7: perturbations.c][code7]
 
 
 Examples:
