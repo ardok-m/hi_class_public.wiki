@@ -16,6 +16,7 @@ The code:
 - [Code 4: input.c][code4]
 - [Code 6: thermodynamics.c][code6]
 - [Code 7: perturbations.c][code7]
+- [Code 8: perturbations.c][code8]
 
 
 Examples:
@@ -43,6 +44,7 @@ Examples:
 [code4]: https://github.com/ardok-m/hi_class_public/wiki/Code4:input.c
 [code6]: https://github.com/ardok-m/hi_class_public/wiki/Code6:thermodynamics.c
 [code7]: https://github.com/ardok-m/hi_class_public/wiki/Code7:perturbations.c
+[code8]: https://github.com/ardok-m/hi_class_public/wiki/Code8:primordial.c
 
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
