@@ -110,7 +110,7 @@ class_test(condition, error_message, "Some text and numbers %d %e", n, x);
 A real example is the following (`source/background.c:913`):
 
 ```
-      /* index_bi_tau must be the last index, because tau is part of this vector for the purpose of being stored, */
+  /* index_bi_tau must be the last index, because tau is part of this vector for the purpose of being stored, */
   /* but it is not a quantity to be integrated (since integration is over tau itself) */
   class_test(pba->index_bi_tau != index_bi-1,
              pba->error_message,
