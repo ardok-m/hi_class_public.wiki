@@ -13,6 +13,7 @@ The code:
 - [Code 1: Philosophy and structure][code1]
 - [Code 2: Indexing][code2]
 - [Code 3: Errors][code3]
+- [Code 4: input.c][code4]
 
 
 Examples:
@@ -37,6 +38,7 @@ Examples:
 [code1]: https://github.com/ardok-m/hi_class_public/wiki/Code1:philosophy-and-structure
 [code2]: https://github.com/ardok-m/hi_class_public/wiki/Code2:indexing
 [code3]: https://github.com/ardok-m/hi_class_public/wiki/Code3:errors
+[code4]: https://github.com/ardok-m/hi_class_public/wiki/Code4:input.c
 
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
