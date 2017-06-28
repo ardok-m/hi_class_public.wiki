@@ -31,21 +31,23 @@ To understand how `input.c` works let's follow the execution path.
 
 1. Create three arrays with the name of the parameter to be searched for in
    the `file_content` structure, its corresponding associated parameter used
-   by CLASS, and the computation stage needed.
+   by CLASS and the computation stage needed.
 
 1. Look for them in `file_content`. If there is none of them is unknown, call
    `input_read_parameters`, if there is one, run a shooting algorithm: 
 
    1. First evaluate `f = desired - computed`. In the particular case of using
       `Omega_smg` as shooting parameter `f = Omega0_smg_desired -
-      Omega0_smg_computed`
+      Omega0_smg_computed`.
 
-   1. Change guessing param so that `x'= f*x*dxdy`, with `dxdy = dx/dy`
+   1. Change guessing param so that `x'= f*x*dxdy`, with `dxdy = dx/dy`.
 
-   1. If `f*f'<0` run a bisection/Ridder method to find root
+   1. If `f*f'<0` exit loop.  Else, repeat previous step untill
+      it fails more than a certain number of times when it will just
+      exit the loop.
 
-   1. Else, repeat same procedure. If this happends more than a certain number
-      of times, return `_FAILURE_`
+   1. Run a bisection method. If the root was not bracketed it will finish the
+      hi_class execution with an error.
 
    and, if more than one unknown parameters are present, try a Newton method
    to find the value of the CLASS associated variables.
@@ -54,7 +56,7 @@ To understand how `input.c` works let's follow the execution path.
     `pba->shooting_failed` and wait until `background.c` to exit hi_class to
     play nicely with MontePython.
 
-1. Set `pba->parameters_tuned_smg = _TRUE_;`
+1. Set `pba->parameters_tuned_smg = _TRUE_;`.
 
 
 ## 3. `input_read_parameters(pfc, ...)`
