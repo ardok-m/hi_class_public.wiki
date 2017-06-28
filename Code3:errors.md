@@ -128,7 +128,7 @@ line number, etc.
   allocation errors.
 
 ```
-  /* macro for allocating memory and returning error if it failed */
+/* macro for allocating memory and returning error if it failed */
 #define class_alloc(pointer, size, error_message_output)  {                                                      \
   pointer=malloc(size);                                                                                          \
   if (pointer == NULL) {                                                                                         \
@@ -141,7 +141,7 @@ line number, etc.
 ```
 
 ```
-  /* macro for allocating memory, initializing it with zeros/ and returning error if it failed */
+/* macro for allocating memory, initializing it with zeros/ and returning error if it failed */
 #define class_calloc(pointer, init,size, error_message_output)  {                                                \
   pointer=calloc(init,size);                                                                                     \
   if (pointer == NULL) {                                                                                         \
@@ -154,7 +154,7 @@ line number, etc.
 ```
 
 ```
-  /* macro for re-allocating memory, returning error if it failed */
+/* macro for re-allocating memory, returning error if it failed */
 #define class_realloc(pointer, newname, size, error_message_output)  {                                          \
     pointer=realloc(newname,size);                                                                               \
   if (pointer == NULL) {                                                                                         \
