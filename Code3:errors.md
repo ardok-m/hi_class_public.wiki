@@ -127,7 +127,7 @@ line number, etc.
   As it can be seen from their definitions, below, they handle the possible
   allocation errors.
 
-  ```
+```
   /* macro for allocating memory and returning error if it failed */
 #define class_alloc(pointer, size, error_message_output)  {                                                      \
   pointer=malloc(size);                                                                                          \
@@ -138,9 +138,9 @@ line number, etc.
     return _FAILURE_;                                                                                            \
   }                                                                                                              \
 }
-  ```
+```
 
-  ```
+```
   /* macro for allocating memory, initializing it with zeros/ and returning error if it failed */
 #define class_calloc(pointer, init,size, error_message_output)  {                                                \
   pointer=calloc(init,size);                                                                                     \
@@ -151,9 +151,9 @@ line number, etc.
     return _FAILURE_;                                                                                            \
   }                                                                                                              \
 }
-  ```
+```
 
-  ```
+```
   /* macro for re-allocating memory, returning error if it failed */
 #define class_realloc(pointer, newname, size, error_message_output)  {                                          \
     pointer=realloc(newname,size);                                                                               \
@@ -164,7 +164,7 @@ line number, etc.
     return _FAILURE_;                                                                                            \
   }                                                                                                              \
 }
-  ```
+```
 
 
 Note: in `main/class.c` there is no "higher level" so the 10 initialization
