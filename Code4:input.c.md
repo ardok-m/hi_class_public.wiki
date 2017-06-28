@@ -33,8 +33,8 @@ To understand how `input.c` works let's follow the execution path.
    the `file_content` structure, its corresponding associated parameter used
    by CLASS and the computation stage needed.
 
-1. Look for them in `file_content`. If there is none of them is unknown, call
-   `input_read_parameters`, if there is one, run a shooting algorithm: 
+1. Look for them in `file_content`. If there is none of them, call
+   `input_read_parameters`; if there is one, run a shooting algorithm: 
 
    1. Call `input_get_guess(&x1, &dxdy, pfzw, errmsg)` to find our guess for
       the unknown parameter value. 
