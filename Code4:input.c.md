@@ -36,15 +36,21 @@ To understand how `input.c` works let's follow the execution path.
 1. Look for them in `file_content`. If there is none of them is unknown, call
    `input_read_parameters`, if there is one, run a shooting algorithm: 
 
-   1. First evaluate `f = desired - computed`. In the particular case of using
-      `Omega_smg` as shooting parameter `f = Omega0_smg_desired -
+   1. Call `input_get_guess(&x1, &dxdy, pfzw, errmsg)` to find our guess for
+      the unknown parameter value. 
+
+   1. Call `input_fzerofun_1d(x1,pfzw,&f1,errmsg);` to evaluate 
+     `f1 = desired_value - computed_value`. In the particular case
+      of using `Omega_smg` as shooting parameter `f = Omega0_smg_desired -
       Omega0_smg_computed`.
 
-   1. Change guessing param so that `x'= f*x*dxdy`, with `dxdy = dx/dy`.
+   1. Change guessing param so that `x2= f*x1*dxdy`, with `dxdy = dx/dy`.
 
-   1. If `f*f'<0` exit loop.  Else, repeat previous step untill
-      it fails more than a certain number of times when it will just
-      exit the loop.
+   1. Call `input_fzerofun_1d(x2,pfzw,&f2,errmsg);`.
+
+   1. If `f1*f2'<0` the root has been bracketed and we exit loop.  Elsewise,
+      repeat previous two steps untill it fails more than a certain number of
+      times when it will just exit the loop.
 
    1. Run a bisection method. If the root was not bracketed it will finish the
       hi_class execution with an error.
