@@ -54,7 +54,48 @@ Note: "*" stands for "pointer". See that all pointers have the same name as the 
 
 It is important to remark that each module depends on the previous one and needs to be sourced the associated strctures (as pointers); except `input.c` that needs to be called with all the pointer to structures in order to fill them with the input/default values. `main/class.c` is a good example.
 
-Another important issue is that CLASS runs as less modules as possible; i.e. if you only request background output, it will only run input.c, background.c and output.c
+Another important issue is that CLASS runs as less modules as possible; i.e. if you only request background output, it will only run input.c, background.c, thermodynamics.c and output.c (all these are mandatory). The following `./class` output is really informative:
+
+```
+Running CLASS version v2.4.5
+Computing background
+ -> age = 13.795359 Gyr
+ -> conformal age = 14165.045412 Mpc
+Computing thermodynamics with Y_He=0.2477
+ -> recombination at z = 1089.267451
+    corresponding to conformal time = 280.576042 Mpc
+    with comoving sound horizon = 144.695940 Mpc
+    angular diameter distance = 12.734921 Mpc
+    and sound horizon angle 100*theta_s = 1.042142
+ -> baryon drag stops at z = 1059.171266
+    corresponding to conformal time = 286.488461 Mpc
+    with comoving sound horizon rs = 147.376600 Mpc
+ -> reionization with optical depth = 0.092473
+    corresponding to conformal time = 4255.316282 Mpc
+ -> free-streaming approximation can be turned on as soon as tau=364.763 Mpc
+No sources requested. Perturbation module skipped.
+No perturbations requested. Primordial module skipped.
+No non-linear spectra requested. Nonlinear module skipped.
+No harmonic space transfer functions to compute. Transfer module skipped.
+No spectra requested. Spectra module skipped.
+No lensing requested. Lensing module skipped.
+No output files requested. Output module skipped.
+```
+
+The ini-file was just:
+
+```
+background_verbose = 10
+thermodynamics_verbose = 10
+perturbations_verbose = 10
+bessels_verbose = 10
+transfer_verbose = 10
+primordial_verbose = 10
+spectra_verbose = 10
+nonlinear_verbose = 10
+lensing_verbose = 10
+output_verbose = 10
+```
 
 ## CLASS modules insight:
 
