@@ -1,4 +1,4 @@
-# classy: `classy.pyx` + `cclassy.pxd`
+# classy: `classy.pyx` and `cclassy.pxd`
 
 As you already know, classy is the python wrapper of CLASS. This means it
 serves as interface between python and C codes. In order to acomplish that,
