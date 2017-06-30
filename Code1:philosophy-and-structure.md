@@ -108,3 +108,13 @@ Each module contains, in this order:
 - some functions `xxx_internal_1(...)`, ..., `xxx_internal_m(...)` that are called only inside the module, within `xxx_init(...)` 
 
 
+# A remark on units:
+
+CLASS uses the following convention:  
+- `c = 1`.  
+- The Planck Mass, `M_P = 1/\sqrt{8\piG} = 1`.  
+- **All quantities are in some power of Mpc.**.  
+- The energy densities and pressures are scaled by `1/(3*M_P^2) = 1/3`; e.g.
+  `rho_CLASS = rho_physical/3`. Then  `H^2 = \sum_i rho_i - K/a^2`.
+
+Important remark: **in hi_class, for the time being, K = 0**.
