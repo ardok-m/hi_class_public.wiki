@@ -16,7 +16,7 @@ The code:
 - [Code 4: input.c][code4]
 - [Code 6: thermodynamics.c][code6]
 - [Code 7: perturbations.c][code7]
-- [Code 8: perturbations.c][code8]
+- [Code 8: primordial.c][code8]
 
 
 Examples:
