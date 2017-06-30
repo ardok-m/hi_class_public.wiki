@@ -1,7 +1,7 @@
 # Code 10: output.c
 
-This module is the responsible to write the requested parameters to a file. We
-reproduce here the documentation header:
+This module is the responsible for writing the requested parameters to a file.
+We reproduce here the documentation header:
 
 ```
 /** @file output.c Documented output module
