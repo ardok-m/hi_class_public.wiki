@@ -117,4 +117,4 @@ CLASS uses the following convention:
 - The energy densities and pressures are scaled by `1/(3*M_P^2) = 1/3`; e.g.
   `rho_CLASS = rho_physical/3`. Then  `H^2 = \sum_i rho_i - K/a^2`.
 
-Important remark: **in hi_class, for the time being, K = 0**.
+Important remark: **in hi_class, for the time being, modified gravity has K = 0**.
