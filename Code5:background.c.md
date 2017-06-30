@@ -51,13 +51,13 @@ blocks:
 Some examples are:
 
 - LCDM:
-    - {A} = {ρ_i, p_i, H, ...}
-    - {B} = {a}
-    - {C} = {t, r_s , D}
+    - `{A} = {ρ_i, p_i, H, ...}`
+    - `{B} = {a}`
+    - `{C} = {t, r_s , D}`
 
 - Quintessence:
-    - {A} = {ρ_i, p_i, H, ..., V_φ, ρ_φ, p_φ}
-    - {B} = {a, φ, φ_0}
+    - `{A} = {ρ_i, p_i, H, ..., V_φ, ρ_φ, p_φ}`
+    - `{B} = {a, φ, φ_0}`
 
 ## How to work with `background.c`: its functions.
 
@@ -101,11 +101,11 @@ Some examples are:
 ## Dynamical indices
 
 In `background.c` there are two kind of dynamical indices:  
-- Those for variables in the table (`{A}, {B}, {C}`) declared in
+- Those for variables in the table (`{A}`, `{B}`, `{C}`) declared in
   `include/background.h` **inside** the `background` structure to ensure others
   modules can used them. For example, `ba.index_bg_a` and `ba.bg_size`.
 
-- Those for the ODE `dy[i] = f(y[j])`, i.e. for variables `{B}, {C}`. They are
+- Those for the ODE `dy[i] = f(y[j])`, i.e. for variables `{B}`, `{C}`. They are
   declared in `include/background.h` but **outside** the `background`
   structure. They cannot be accessed outside `background.c`. For example,
   `index_bi_a` or `index_bi_M_pl_smg`.
