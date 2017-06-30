@@ -5,7 +5,6 @@
 [Introducing new models][new-models]  
 
 The code:
-
 - [Code 1: Philosophy and structure][code1]
 - [Code 2: Indexing][code2]
 - [Code 3: Errors][code3]
@@ -17,7 +16,6 @@ The code:
 
 
 Examples:
-
 - [Example 1: hi_class paper fig2. Using ./class and classy][example1]
 - [Example 2: modify input.c.New param][example2]
 - [Example 3: new gravity model. Ocillating alphas][example3]
