@@ -15,7 +15,7 @@ The code:
 - [Code 8: primordial.c][code8]
 - [Code 10: output.c][code10]
 - [Other modules][codeX]
-
+- [classy: classy.pyx and classy.pxd][code-classy]
 
 Examples:
 - [Example 1: hi_class paper fig2. Using ./class and classy][example1]
@@ -41,6 +41,7 @@ Examples:
 [code8]: https://github.com/ardok-m/hi_class_public/wiki/Code8:primordial.c
 [code10]: https://github.com/ardok-m/hi_class_public/wiki/Code10:output.c
 [codeX]: https://github.com/ardok-m/hi_class_public/wiki/CodeX:other_modules.c
+[code-classy]: https://github.com/ardok-m/hi_class_public/wiki/classy:classy.pyx_cclassy.pxd
 
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
