@@ -1,12 +1,8 @@
-[Home][home]
-
-[Installation][installation]
-
-[Basic usage][Basic-usage]
-
-[classy: the python wrapper][classy]
-
-[Introducing new models][new-models]
+[Home][home]  
+[Installation][installation]  
+[Basic usage][Basic-usage]  
+[classy: the python wrapper][classy]  
+[Introducing new models][new-models]  
 
 The code:
 
@@ -23,13 +19,9 @@ The code:
 Examples:
 
 - [Example 1: hi_class paper fig2. Using ./class and classy][example1]
-   
 - [Example 2: modify input.c.New param][example2]
-     
 - [Example 3: new gravity model. Ocillating alphas][example3]
-     
 - [Example 4: new species][example4]
-     
 - [Example 5: new method in classy. w0-wa][example5]
 
 
