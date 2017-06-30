@@ -14,6 +14,7 @@ The code:
 - [Code 2: Indexing][code2]
 - [Code 3: Errors][code3]
 - [Code 4: input.c][code4]
+- [Code 5: background.c][code5]
 - [Code 6: thermodynamics.c][code6]
 - [Code 7: perturbations.c][code7]
 - [Code 8: primordial.c][code8]
@@ -42,6 +43,7 @@ Examples:
 [code2]: https://github.com/ardok-m/hi_class_public/wiki/Code2:indexing
 [code3]: https://github.com/ardok-m/hi_class_public/wiki/Code3:errors
 [code4]: https://github.com/ardok-m/hi_class_public/wiki/Code4:input.c
+[code5]: https://github.com/ardok-m/hi_class_public/wiki/Code5:background.c
 [code6]: https://github.com/ardok-m/hi_class_public/wiki/Code6:thermodynamics.c
 [code7]: https://github.com/ardok-m/hi_class_public/wiki/Code7:perturbations.c
 [code8]: https://github.com/ardok-m/hi_class_public/wiki/Code8:primordial.c
