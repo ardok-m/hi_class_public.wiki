@@ -13,6 +13,7 @@ The code:
 - [Code 6: thermodynamics.c][code6]
 - [Code 7: perturbations.c][code7]
 - [Code 8: primordial.c][code8]
+- [Other modules][codeX]
 
 
 Examples:
@@ -37,6 +38,7 @@ Examples:
 [code6]: https://github.com/ardok-m/hi_class_public/wiki/Code6:thermodynamics.c
 [code7]: https://github.com/ardok-m/hi_class_public/wiki/Code7:perturbations.c
 [code8]: https://github.com/ardok-m/hi_class_public/wiki/Code8:primordial.c
+[codeX]: https://github.com/ardok-m/hi_class_public/wiki/CodeX:other_modules.c
 
 [example1]: https://github.com/ardok-m/hi_class_public/wiki/Example1:hi_class-paper-fig2
 [example2]: https://github.com/ardok-m/hi_class_public/wiki/Example2:modify-input.c-new-param
