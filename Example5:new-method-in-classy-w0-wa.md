@@ -86,7 +86,7 @@ copy this fragment of code and paste elsewhere. Then, we change its name to
         if background_at_tau(&self.ba,tau,self.ba.long_info,self.ba.inter_normal,&last_index,pvecback)==_FAILURE_:
             raise CosmoSevereError(self.ba.error_message)
 
-        w0 = pvecback[self.ba.index_bg_rho_smg]/pvecback[self.ba.index_bg_p_smg]
+        w0 = pvecback[self.ba.index_bg_p_smg]/pvecback[self.ba.index_bg_rho_smg]
 
         free(pvecback)
 
@@ -144,7 +144,7 @@ Now, we can modify the previous block to adjust it to our needs:
             if background_at_tau(&self.ba,tau,self.ba.long_info,self.ba.inter_normal,&last_index,pvecback)==_FAILURE_:
                 raise CosmoSevereError(self.ba.error_message)
 
-            w.append(pvecback[self.ba.index_bg_rho_smg]/pvecback[self.ba.index_bg_p_smg])
+            w.append(pvecback[self.ba.index_bg_p_smg]/pvecback[self.ba.index_bg_rho_smg])
 
         free(pvecback)
 
