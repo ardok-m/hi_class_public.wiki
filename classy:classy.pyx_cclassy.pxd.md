@@ -31,7 +31,7 @@ defined:
 - `struct_cleanup()`. Call `xxx_free()` for the computed levels if `ready is
   not False` (freeing a non-allocated memory causes a `segementation_fault`).
 - `empty()`. Remove set parameters and set `ready = False`.
-- `get_curent_derived_parameters`. Return the computed value of the parameters
+- `get_current_derived_parameters`. Return the computed value of the parameters
   given as input (e.g. `['h', '100*theta_s', ...]`). This method is used by
   MontePython to obtain the value of the `'derived'` parameters. If you want
   MontePython to understand a new parameter (e.g. w0_smg()), you must add it
