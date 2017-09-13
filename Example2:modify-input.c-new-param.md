@@ -58,7 +58,7 @@ Note: We can use `param3` and `flag3` because they are already initialized. In c
 Then, we have to modify the `class_test` conditions, so that only one of the three variables is given as input:
 
 ```
-  class_test(((flag1 == _TRUE_) && (flag2 == _TRUE_) && (flag3 == _TRUE_)),
+  class_test(class_at_least_two_of_three(flag1, flag2, flag3),
              errmsg,
              "In input file, you can only enter one of Omega_b, omega_b or eta_b, choose one");
 ```
@@ -83,7 +83,7 @@ Putting all together:
   class_call(parser_read_double(pfc,"eta_b",&param3,&flag3,errmsg),
              errmsg,
              errmsg);
-  class_test(((flag1 == _TRUE_) && (flag2 == _TRUE_) && (flag3 == _TRUE_)),
+  class_test(class_at_least_two_of_three(flag1, flag2, flag3),
              errmsg,
              "In input file, you can only enter one of Omega_b, omega_b or eta_b, choose one");
   if (flag1 == _TRUE_)
@@ -95,11 +95,3 @@ Putting all together:
 
   Omega_tot += pba->Omega0_b;
 ```
-
-
-
-
-
-
-
-
