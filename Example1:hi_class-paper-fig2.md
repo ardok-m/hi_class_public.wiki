@@ -187,10 +187,8 @@ lcdmCl = cosmo.raw_cl()
 # In[8]:
 
 lcdmPk = []
-kList = np.linspace(10**(-5), 10**(-1), 3000)
-for k in kList:
-    lcdmPk.append(cosmo.pk(k, 0))
-lcdmPk = np.array(lcdmPk)
+kList = np.logspace(10**(-5), 10**(-1), 3000)
+lcdmPk = np.array([cosmo.pk(k, 0) for k in klist])
 ```
 
 Finally, we must clean the structures in order to save memory.
