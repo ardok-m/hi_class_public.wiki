@@ -186,7 +186,6 @@ lcdmCl = cosmo.raw_cl()
 
 # In[8]:
 
-lcdmPk = []
 kList = np.logspace(10**(-5), 10**(-1), 3000)
 lcdmPk = np.array([cosmo.pk(k, 0) for k in klist])
 ```
@@ -237,10 +236,7 @@ for x_b in [0, 0.625, 1.25, 1.875, 2.5]:
     cosmo.set(params)
     cosmo.compute()
     cl[x_b] = cosmo.raw_cl()
-    pk[x_b] = []
-    for k in kList:
-        pk[x_b].append(cosmo.pk(k, 0))
-    pk[x_b] = np.array(pk[x_b])
+    pk[x_b] = np.array([cosmo.pk(k,0) for k in kList])
     cosmo.struct_cleanup()
 ```
 
