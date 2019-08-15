@@ -18,7 +18,7 @@ Hi_CLASS is currently being developed by
 
    * Emilio Bellini (main developer)
    * Julien Lesgourgues
-   * Ignacy Sawicki
+   * Ignacy Sawicki (main developer)
    * Miguel Zumalacarregui (main developer)
 
 We are very grateful to Thomas Tram for his invaluable advice and Janina Renk for puting Hi_CLASS to work during her Master's thesis and suggesting improvements.
